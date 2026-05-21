@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>もふもふ子犬のお家 | 可愛い子犬販売</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ヘッダー -->
+  <header>
+    <div class="header-inner">
+      <div class="logo">🐾 もふもふ子犬のお家</div>
+      <nav>
+        <a href="#about">この子について</a>
+        <a href="#info">詳細情報</a>
+        <a href="#contact">お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ヒーローセクション -->
+  <section class="hero">
+    <div class="hearts">
+      <span>♡</span><span>♡</span><span>♡</span>
+    </div>
+    <div class="hero-content">
+      <div class="hero-image-wrap">
+        <img src="images/puppy.jpg" alt="可愛い子犬" class="hero-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="img-placeholder">🐾<br>画像を準備中</div>
+        <div class="badge">新着!</div>
+      </div>
+      <div class="hero-text">
+        <p class="breed-label">ペキニーズ系MIX</p>
+        <h1>もふもふの<br>天使がやってきた🍓</h1>
+        <p class="tagline">ふわふわのお顔と、まんまるおめめが自慢です。<br>いつでもあなたのそばに寄り添う、愛情いっぱいの子です。</p>
+        <div class="price-box">
+          <span class="price-label">販売価格</span>
+          <span class="price">¥298,000<small>（税込）</small></span>
+        </div>
+        <a href="#contact" class="btn-primary">お問い合わせはこちら</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- この子についてセクション -->
+  <section id="about" class="about">
+    <h2 class="section-title">この子について</h2>
+    <div class="about-cards">
+      <div class="card">
+        <div class="card-icon">🐾</div>
+        <h3>性格</h3>
+        <p>好奇心旺盛で甘えん坊。おもちゃが大好きで、一緒に遊ぶのが大好きです。</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🍓</div>
+        <h3>好きなもの</h3>
+        <p>ぬいぐるみ・おもちゃ遊び・お昼寝。いちごのおもちゃがお気に入りです！</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🏠</div>
+        <h3>おうちでは</h3>
+        <p>おとなしく室内飼いに向いています。一人暮らしの方にもおすすめです。</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">💕</div>
+        <h3>相性の良い家族</h3>
+        <p>小さなお子様から高齢の方まで、優しく接してくれる家族を待っています。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 詳細情報セクション -->
+  <section id="info" class="info">
+    <h2 class="section-title">詳細情報</h2>
+    <div class="info-table-wrap">
+      <table class="info-table">
+        <tr>
+          <th>犬種</th>
+          <td>ペキニーズ系MIX（超小型犬）</td>
+        </tr>
+        <tr>
+          <th>性別</th>
+          <td>女の子 ♀</td>
+        </tr>
+        <tr>
+          <th>毛色</th>
+          <td>ブラウン＆ブラック（サーブル）</td>
+        </tr>
+        <tr>
+          <th>体重（目安）</th>
+          <td>成犬時 約2〜3kg</td>
+        </tr>
+        <tr>
+          <th>誕生日</th>
+          <td>2025年12月（応相談）</td>
+        </tr>
+        <tr>
+          <th>ワクチン</th>
+          <td>1回接種済み</td>
+        </tr>
+        <tr>
+          <th>マイクロチップ</th>
+          <td>装着済み</td>
+        </tr>
+        <tr>
+          <th>健康保証</th>
+          <td>1年間の健康保証付き</td>
+        </tr>
+        <tr>
+          <th>販売価格</th>
+          <td><strong>¥298,000（税込）</strong></td>
+        </tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- フォトギャラリー風セクション -->
+  <section class="gallery-note">
+    <div class="gallery-inner">
+      <p class="quote">"毎日がもっと幸せになる、<br>とびきり可愛い家族を迎えませんか？"</p>
+      <div class="paw-row">🐾🐾🐾</div>
+    </div>
+  </section>
+
+  <!-- お問い合わせセクション -->
+  <section id="contact" class="contact">
+    <h2 class="section-title">お問い合わせ</h2>
+    <p class="contact-desc">ご質問・見学のご希望など、お気軽にどうぞ。<br>お返事は通常1〜2営業日以内にいたします。</p>
+    <form class="contact-form" onsubmit="handleSubmit(event)">
+      <div class="form-group">
+        <label for="name">お名前 <span class="required">必須</span></label>
+        <input type="text" id="name" name="name" placeholder="山田 花子" required>
+      </div>
+      <div class="form-group">
+        <label for="email">メールアドレス <span class="required">必須</span></label>
+        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+      </div>
+      <div class="form-group">
+        <label for="phone">電話番号</label>
+        <input type="tel" id="phone" name="phone" placeholder="090-0000-0000">
+      </div>
+      <div class="form-group">
+        <label for="message">メッセージ <span class="required">必須</span></label>
+        <textarea id="message" name="message" rows="5" placeholder="見学希望、質問など何でもお気軽に..." required></textarea>
+      </div>
+      <button type="submit" class="btn-primary">送信する</button>
+    </form>
+    <div id="success-msg" class="success-msg" style="display:none;">
+      ありがとうございます！お問い合わせを受け付けました。近日中にご連絡いたします 🐾
+    </div>
+  </section>
+
+  <!-- フッター -->
+  <footer>
+    <div class="footer-inner">
+      <p class="footer-logo">🐾 もふもふ子犬のお家</p>
+      <p class="footer-note">動物取扱業登録番号：東京都 第〇〇〇〇号</p>
+      <p class="footer-copy">&copy; 2026 もふもふ子犬のお家. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.querySelector('.contact-form').style.display = 'none';
+      document.getElementById('success-msg').style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
